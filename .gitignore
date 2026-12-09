@@ -1,0 +1,23 @@
+
+# Maven build files
+target/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Java compiled files
+*.class
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local configuration and secrets
+.env
+.env.*
+application-local.properties
